@@ -17,18 +17,22 @@
     <main class="card">
         <section class="panel">
             <h2>
-                Bienvenido
+                Bienvenido!
             </h2>
             <p>Esta es la pagina para aprender a implementar diferentes cambios en github mientras navegamos a traves de
                 las modificaciones de nuestros HTML y CSS</p>
         </section>
         <section class="form-box">
             <h1>Crear cuenta</h1>
-            <input name="nombre" type="text" placeholder="Nombre">
-            <input name="email" type="email" placeholder="E-mail">
-            <input name="contrasena" type="password" placeholder="Contrasena">
-            <input type="checkbox"><label class="terms">Acepto los terminos</label>
-            <input type="button" placeholder="Registrarse">
+            <form>
+                <input name="nombre" type="text" placeholder="Nombre">
+                <input name="email" type="email" placeholder="E-mail">
+                <input name="contrasena" type="password" placeholder="Contrasena">
+                <input id="check" type="checkbox">
+                <label id="check" class="terms">Acepto los terminos</label>
+                <input class="button" for="check" type="button" placeholder="Registrarse">
+            </form>
+
             <p class="switch">¿Ya tienes cuenta?
                 <a href="./login.html">Inicia sesión</a>
             </p>
