@@ -18,7 +18,7 @@ body {
         height: 480px;
         border-radius: 20px;
         overflow: hidden;
-        box-shadow: 0 0 5px;
+        box-shadow: 0 0 100px rgba(0, 0, 0, 0.126);
         justify-content: center;
     }
 
