@@ -74,9 +74,9 @@ body {
         font-size: 14px;
     }
 
-    input[type="button"] {
+    button {
         background-color: #FF4B2B;
-        color: #E9EBEF;
+        color: white;
         border: none;
         padding: 14px;
         font-weight: 600;
@@ -85,32 +85,31 @@ body {
         cursor: pointer;
         margin-top: 10px;
         transition: 0.3 ease;
-    }
 
-    input[type="button"]:hover {
-        color: #E03A1C;
-    }
-
-
-    .terms {
-        font-size: 14px;
-        font-weight: 300;
-        color: #888;
-    }
-
-    .switch {
-        align-items: center;
-        font-size: 14px;
-        color: #555;
-        margin: 25px;
-
-        a {
-            color: #FF4B2B;
-            font-weight: 600;
-            text-decoration: none;
+        &:hover {
+            background-color: #E03A1C;
         }
+
+
+        .terms {
+            font-size: 14px;
+            font-weight: 300;
+            color: #888;
+        }
+
+        .switch {
+            align-items: center;
+            font-size: 14px;
+            color: #555;
+            margin: 25px;
+
+            a {
+                color: #FF4B2B;
+                font-weight: 600;
+                text-decoration: none;
+            }
+        }
+
+
+
     }
-
-
-
-}
